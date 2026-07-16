@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">ESMARINE social sharing graphic</title>
+  <desc id="desc">Branded navy and white graphic for ESMARINE with a vessel silhouette and maritime chart lines.</desc>
+  <rect width="1200" height="630" fill="#071522"/>
+  <path d="M0 482c120-58 235-76 348-54 102 20 203 76 316 70 120-7 226-83 356-80 72 2 132 27 180 52v160H0Z" fill="#0B1F33"/>
+  <path d="M0 514c140-54 254-66 348-36 99 32 183 80 296 68 116-12 193-79 322-83 93-3 170 27 234 64v103H0Z" fill="#0E304D"/>
+  <g opacity=".28" stroke="#D9E0E7" stroke-width="1">
+    <path d="M72 112h1056M72 210h1056M72 308h1056M72 406h1056"/>
+    <path d="M184 70v490M328 70v490M472 70v490M616 70v490M760 70v490M904 70v490M1048 70v490"/>
+  </g>
+  <circle cx="930" cy="142" r="52" fill="none" stroke="#2F6F73" stroke-width="4"/>
+  <path d="M930 91v102M879 142h102M894 106l72 72M966 106l-72 72" stroke="#2F6F73" stroke-width="2" opacity=".8"/>
+  <g transform="translate(646 258)">
+    <path d="M28 92h502l-36 72H112c-36 0-70-20-84-72Z" fill="#FFFFFF"/>
+    <path d="M250 0h176l42 92H276Z" fill="#FFFFFF"/>
+    <path d="M282 18h90l28 74H310Z" fill="#D9E0E7"/>
+    <path d="M72 56h84M192 56h78M530 92h122" stroke="#2F6F73" stroke-width="8" stroke-linecap="round"/>
+    <path d="M96 60h42M186 60h44M274 60h44" stroke="#0B1F33" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(88 102)">
+    <rect width="124" height="90" rx="14" fill="#FFFFFF"/>
+    <path d="M18 58c22-16 41-21 58-16 13 4 24 14 46 7v21c-26 15-47 15-65 6-15-7-27-17-39-18Z" fill="#2F6F73"/>
+    <path d="M18 65c22 2 38 13 56 18 17 5 33 2 48-8v15H18Z" fill="#0B1F33"/>
+    <text x="24" y="38" fill="#0B1F33" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="0">ES</text>
+  </g>
+  <text x="88" y="284" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" letter-spacing="0">
+    ESMARINE
+  </text>
+  <text x="88" y="350" fill="#D9E0E7" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" letter-spacing="0">
+    Marine Consultants &amp; Surveys
+  </text>
+  <text x="88" y="420" fill="#AAB7C4" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="0">
+    Vessel inspections, bunker surveys, damage assessment,
+  </text>
+  <text x="88" y="456" fill="#AAB7C4" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="0">
+    technical inspection, and practical reporting.
+  </text>
+  <line x1="88" y1="506" x2="392" y2="506" stroke="#2F6F73" stroke-width="8" stroke-linecap="round"/>
+</svg>

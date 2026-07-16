@@ -1,0 +1,38 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Abstract marine survey graphic</title>
+  <desc id="desc">A vessel silhouette, chart grid, and technical inspection lines.</desc>
+  <rect width="1200" height="800" fill="#071522"/>
+  <path d="M0 620C132 574 236 574 350 612C464 650 568 669 700 619C826 571 961 550 1200 607V800H0V620Z" fill="#0B1F33"/>
+  <path d="M0 662C153 625 267 624 391 656C528 691 658 704 808 651C934 607 1047 606 1200 642" stroke="#2F6F73" stroke-width="3" opacity=".55"/>
+  <g opacity=".22" stroke="#D9E0E7" stroke-width="1">
+    <path d="M80 80H1120"/>
+    <path d="M80 160H1120"/>
+    <path d="M80 240H1120"/>
+    <path d="M80 320H1120"/>
+    <path d="M80 400H1120"/>
+    <path d="M80 480H1120"/>
+    <path d="M80 560H1120"/>
+    <path d="M160 40V680"/>
+    <path d="M280 40V680"/>
+    <path d="M400 40V680"/>
+    <path d="M520 40V680"/>
+    <path d="M640 40V680"/>
+    <path d="M760 40V680"/>
+    <path d="M880 40V680"/>
+    <path d="M1000 40V680"/>
+  </g>
+  <g transform="translate(345 285)">
+    <path d="M90 170H590L545 235H168C128 235 96 210 90 170Z" fill="#FFFFFF" opacity=".9"/>
+    <path d="M168 122H360L410 170H126L168 122Z" fill="#D9E0E7"/>
+    <path d="M392 78H485L526 170H415L392 78Z" fill="#F4F6F8"/>
+    <path d="M426 98H462L482 147H438L426 98Z" fill="#0B1F33" opacity=".7"/>
+    <path d="M179 143H211M235 143H267M292 143H324" stroke="#0B1F33" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+    <path d="M52 170H632" stroke="#2F6F73" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g opacity=".75">
+    <circle cx="872" cy="184" r="52" stroke="#2F6F73" stroke-width="3"/>
+    <circle cx="872" cy="184" r="8" fill="#2F6F73"/>
+    <path d="M872 132V236M820 184H924M835 147L909 221M909 147L835 221" stroke="#2F6F73" stroke-width="2"/>
+  </g>
+  <path d="M170 505C271 444 359 431 456 461C548 490 628 492 731 430C810 383 903 363 1031 395" stroke="#FFFFFF" stroke-width="4" opacity=".28"/>
+</svg>

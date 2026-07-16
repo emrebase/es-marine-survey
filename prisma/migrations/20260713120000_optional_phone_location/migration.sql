@@ -1,0 +1,2 @@
+ALTER TABLE `Enquiry` MODIFY `phone` VARCHAR(80) NULL;
+ALTER TABLE `Enquiry` MODIFY `portLocation` VARCHAR(160) NULL;

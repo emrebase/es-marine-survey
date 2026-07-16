@@ -1,0 +1,235 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), Arial, sans-serif;
+  --color-navy: #071a2b;
+  --color-deep-navy: #04111d;
+  --color-secondary-navy: #0b2a42;
+  --color-light-gray: #f4f7f9;
+  --color-mid-gray: #526273;
+  --color-border-gray: #d9e0e7;
+  --color-maritime: #2f7d83;
+  --color-soft-aqua: #dcecef;
+  --color-off-white: #f7f9fa;
+  --color-safety-orange: #e97832;
+}
+
+:root {
+  color-scheme: light;
+  background: var(--color-off-white);
+  color: var(--color-navy);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 12% 0%, rgb(220 236 239 / 0.6), transparent 28rem),
+    linear-gradient(180deg, var(--color-off-white) 0%, #ffffff 42%, var(--color-off-white) 100%);
+  font-family: var(--font-inter), Arial, sans-serif;
+}
+
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+::selection {
+  background: var(--color-maritime);
+  color: white;
+}
+
+.focus-ring {
+  @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange;
+}
+
+.field-base {
+  @apply w-full rounded-xl border border-border-gray bg-white px-4 py-3.5 text-base text-navy shadow-sm shadow-navy/5 transition placeholder:text-mid-gray focus:border-maritime focus:outline-none focus:ring-4 focus:ring-maritime/15;
+}
+
+.section-band {
+  @apply relative overflow-hidden border-y border-border-gray bg-[linear-gradient(180deg,var(--color-off-white)_0%,var(--color-soft-aqua)_100%)];
+}
+
+.surface-card {
+  @apply rounded-lg border border-border-gray bg-white shadow-sm shadow-navy/5;
+}
+
+.eyebrow-badge {
+  @apply inline-flex max-w-full items-center gap-2 rounded-full border border-maritime/20 bg-white/92 px-3.5 py-1.5 text-sm font-semibold uppercase tracking-normal text-maritime shadow-sm shadow-navy/5;
+}
+
+.premium-card {
+  @apply rounded-lg border border-border-gray bg-white shadow-sm shadow-navy/5 transition hover:-translate-y-1 hover:border-maritime/45 hover:shadow-xl hover:shadow-navy/10 motion-reduce:hover:translate-y-0;
+}
+
+.image-shell {
+  @apply relative overflow-hidden rounded-lg border border-white/10 bg-deep-navy shadow-2xl shadow-navy/20;
+}
+
+.accent-rule {
+  @apply relative before:absolute before:left-0 before:top-0 before:h-1 before:w-14 before:rounded-full before:bg-safety-orange;
+}
+
+.linkedin-carousel-viewport {
+  contain: layout paint;
+}
+
+.linkedin-carousel-track {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  padding-block: 0.125rem 0.5rem;
+  padding-inline-start: 0;
+  scroll-padding-inline: 0.125rem;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.linkedin-carousel-track::-webkit-scrollbar {
+  display: none;
+  height: 0;
+  width: 0;
+}
+
+.linkedin-carousel-track > li {
+  display: flex;
+  flex: 0 0 88%;
+  min-width: 0;
+}
+
+.chart-grid {
+  position: relative;
+  overflow: hidden;
+}
+
+.chart-grid::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgb(47 125 131 / 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(47 125 131 / 0.08) 1px, transparent 1px),
+    radial-gradient(circle at 18% 22%, rgb(47 125 131 / 0.12), transparent 18rem);
+  background-size:
+    72px 72px,
+    72px 72px,
+    auto;
+  mask-image: linear-gradient(90deg, transparent, black 18%, black 82%, transparent);
+}
+
+.navy-chart {
+  position: relative;
+  overflow: hidden;
+}
+
+.navy-chart::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgb(220 236 239 / 0.075) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(220 236 239 / 0.06) 1px, transparent 1px),
+    radial-gradient(circle at 82% 12%, rgb(47 125 131 / 0.28), transparent 24rem);
+  background-size:
+    84px 84px,
+    84px 84px,
+    auto;
+  opacity: 0.9;
+}
+
+.section-glow {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 9999px;
+  filter: blur(64px);
+}
+
+.timeline-line {
+  position: relative;
+}
+
+.timeline-line::before {
+  content: "";
+  position: absolute;
+  left: 1.25rem;
+  top: 2.75rem;
+  bottom: 1rem;
+  width: 2px;
+  background: linear-gradient(180deg, var(--color-safety-orange), rgb(47 125 131 / 0.35));
+}
+
+@media (min-width: 1024px) {
+  .timeline-line::before {
+    left: 7%;
+    right: 7%;
+    top: 2rem;
+    bottom: auto;
+    width: auto;
+    height: 2px;
+    background: linear-gradient(90deg, var(--color-safety-orange), rgb(47 125 131 / 0.28));
+  }
+}
+
+.linkedin-card-title,
+.linkedin-card-excerpt {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+}
+
+.linkedin-card-title {
+  -webkit-line-clamp: 2;
+}
+
+.linkedin-card-excerpt {
+  -webkit-line-clamp: 4;
+}
+
+@media (min-width: 640px) {
+  .linkedin-carousel-track > li {
+    flex-basis: calc((100% - 1.5rem) / 2);
+  }
+}
+
+@media (min-width: 1024px) {
+  .linkedin-carousel-track > li {
+    flex-basis: calc((100% - 3rem) / 3);
+  }
+}
+
+@media (max-width: 639px) {
+  .chart-grid::before,
+  .navy-chart::before {
+    background-size:
+      56px 56px,
+      56px 56px,
+      auto;
+    opacity: 0.65;
+  }
+}

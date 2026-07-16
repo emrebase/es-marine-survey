@@ -1,0 +1,92 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="960"
+  height="600"
+  viewBox="0 0 960 600"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">ESMARINE branded project highlight graphic</title>
+  <desc id="desc">
+    Navy ESMARINE project highlight graphic with wave, vessel silhouette, and LinkedIn mark.
+  </desc>
+  <rect width="960" height="600" fill="#071522" />
+  <path
+    d="M0 382C114 334 218 412 332 370C456 324 568 386 690 338C800 294 878 318 960 286V600H0Z"
+    fill="#10283F"
+  />
+  <path
+    d="M0 438C124 386 236 466 358 418C482 370 592 426 704 380C806 338 884 354 960 326"
+    fill="none"
+    stroke="#2F6F73"
+    stroke-width="6"
+    opacity=".8"
+  />
+  <g transform="translate(262 252)">
+    <path d="M58 82H430L382 148H122C92 148 68 128 50 94Z" fill="#F4F6F8" />
+    <path d="M142 54H316L360 82H110Z" fill="#D9E0E7" />
+    <rect x="174" y="39" width="44" height="15" rx="5" fill="#0B1F33" />
+    <rect x="238" y="39" width="44" height="15" rx="5" fill="#0B1F33" />
+    <path d="M0 86H500" stroke="#2F6F73" stroke-width="12" stroke-linecap="round" />
+  </g>
+  <g transform="translate(740 96)">
+    <rect
+      width="96"
+      height="96"
+      rx="22"
+      fill="#FFFFFF"
+      fill-opacity=".1"
+      stroke="#FFFFFF"
+      stroke-opacity=".22"
+    />
+    <text
+      x="48"
+      y="63"
+      text-anchor="middle"
+      font-family="Arial, sans-serif"
+      font-size="44"
+      font-weight="700"
+      fill="#FFFFFF"
+    >
+      in
+    </text>
+  </g>
+  <g transform="translate(80 82)">
+    <rect width="118" height="74" rx="14" fill="#FFFFFF" />
+    <path d="M20 42C44 20 78 20 100 42L92 60H28Z" fill="#2F6F73" />
+    <path d="M18 46C46 56 74 56 102 46L94 64H26Z" fill="#0B1F33" />
+  </g>
+  <text
+    x="80"
+    y="212"
+    font-family="Arial, sans-serif"
+    font-size="46"
+    font-weight="700"
+    fill="#FFFFFF"
+  >
+    Condition Survey
+  </text>
+  <text
+    x="80"
+    y="264"
+    font-family="Arial, sans-serif"
+    font-size="46"
+    font-weight="700"
+    fill="#FFFFFF"
+  >
+    Highlights
+  </text>
+  <text x="80" y="318" font-family="Arial, sans-serif" font-size="23" fill="#D9E0E7">
+    ESMARINE field update
+  </text>
+  <text
+    x="80"
+    y="512"
+    font-family="Arial, sans-serif"
+    font-size="18"
+    font-weight="700"
+    fill="#9ED5D8"
+  >
+    PRE-PURCHASE • CONDITION INSPECTION
+  </text>
+</svg>

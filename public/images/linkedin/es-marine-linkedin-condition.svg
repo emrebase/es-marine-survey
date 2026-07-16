@@ -1,0 +1,96 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="960"
+  height="600"
+  viewBox="0 0 960 600"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">ESMARINE branded vessel condition update graphic</title>
+  <desc id="desc">
+    Navy ESMARINE graphic with inspection lines, a vessel outline, and LinkedIn mark.
+  </desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#071522" />
+      <stop offset="1" stop-color="#0B1F33" />
+    </linearGradient>
+    <linearGradient id="sea" x1="0" x2="1">
+      <stop offset="0" stop-color="#2F6F73" stop-opacity=".75" />
+      <stop offset="1" stop-color="#5DA9AE" stop-opacity=".25" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)" />
+  <path
+    d="M0 410 C130 360 250 448 386 395 C520 342 642 388 760 348 C840 320 900 333 960 310 L960 600 L0 600 Z"
+    fill="#10283F"
+  />
+  <path
+    d="M0 450 C126 398 250 482 386 430 C530 374 640 428 760 388 C840 360 900 371 960 348"
+    fill="none"
+    stroke="url(#sea)"
+    stroke-width="5"
+  />
+  <g opacity=".24" stroke="#D9E0E7">
+    <path d="M100 122H820M100 184H820M100 246H820M100 308H820M100 370H820" />
+    <path d="M166 88V414M276 88V414M386 88V414M496 88V414M606 88V414M716 88V414" />
+  </g>
+  <g transform="translate(254 244)">
+    <path d="M74 82H418L372 148H132C94 148 70 126 54 92Z" fill="#F4F6F8" />
+    <path d="M142 52H302L352 82H104Z" fill="#D9E0E7" />
+    <rect x="178" y="38" width="44" height="16" rx="5" fill="#0B1F33" />
+    <rect x="242" y="38" width="44" height="16" rx="5" fill="#0B1F33" />
+    <path d="M0 90H476" stroke="#2F6F73" stroke-width="12" stroke-linecap="round" />
+    <path d="M118 130H384" stroke="#667085" stroke-width="4" opacity=".35" />
+  </g>
+  <g transform="translate(720 92)">
+    <rect
+      width="96"
+      height="96"
+      rx="22"
+      fill="#FFFFFF"
+      fill-opacity=".1"
+      stroke="#FFFFFF"
+      stroke-opacity=".22"
+    />
+    <text
+      x="48"
+      y="63"
+      text-anchor="middle"
+      font-family="Arial, sans-serif"
+      font-size="44"
+      font-weight="700"
+      fill="#FFFFFF"
+    >
+      in
+    </text>
+  </g>
+  <g transform="translate(74 72)">
+    <rect width="116" height="72" rx="14" fill="#FFFFFF" />
+    <path d="M20 40 C44 20 76 20 98 40 L90 58H28Z" fill="#2F6F73" />
+    <path d="M18 44 C46 54 72 54 100 44 L92 62H26Z" fill="#0B1F33" />
+  </g>
+  <text
+    x="74"
+    y="188"
+    font-family="Arial, sans-serif"
+    font-size="38"
+    font-weight="700"
+    fill="#FFFFFF"
+  >
+    ESMARINE
+  </text>
+  <text x="74" y="232" font-family="Arial, sans-serif" font-size="24" fill="#D9E0E7">
+    Vessel Condition Inspection
+  </text>
+  <text
+    x="74"
+    y="508"
+    font-family="Arial, sans-serif"
+    font-size="18"
+    font-weight="700"
+    fill="#9ED5D8"
+  >
+    PRE-PURCHASE • MARINE SURVEY • CONDITION INSPECTION
+  </text>
+</svg>

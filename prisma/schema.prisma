@@ -1,0 +1,77 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+enum EnquiryStatus {
+  NEW
+  IN_REVIEW
+  CLOSED
+}
+
+enum NotificationChannel {
+  EMAIL
+  WHATSAPP
+}
+
+enum NotificationProvider {
+  SMTP
+  META_WHATSAPP_CLOUD
+  DISABLED
+}
+
+enum NotificationStatus {
+  SUCCESS
+  FAILED
+  SKIPPED
+}
+
+model Enquiry {
+  id            String               @id @default(cuid())
+  reference     String               @unique @db.VarChar(40)
+  fullName      String               @db.VarChar(160)
+  company       String?              @db.VarChar(160)
+  email         String               @db.VarChar(320)
+  phone         String?              @db.VarChar(80)
+  vesselOrImo   String               @db.VarChar(160)
+  portLocation  String?              @db.VarChar(160)
+  surveyDate    DateTime             @db.Date
+  surveyType    String               @db.VarChar(80)
+  projectDetails String?             @db.Text
+  message       String?              @db.Text
+  sourcePath    String               @db.VarChar(200)
+  consentAccepted Boolean            @default(false)
+  consentAt     DateTime
+  status        EnquiryStatus        @default(NEW)
+  createdAt     DateTime             @default(now())
+  updatedAt     DateTime             @updatedAt
+
+  notificationAttempts NotificationAttempt[]
+
+  @@index([createdAt])
+  @@index([status])
+  @@index([email])
+  @@index([vesselOrImo])
+}
+
+model NotificationAttempt {
+  id           String               @id @default(cuid())
+  enquiryId    String
+  enquiry      Enquiry              @relation(fields: [enquiryId], references: [id], onDelete: Cascade)
+  channel      NotificationChannel
+  provider     NotificationProvider
+  status       NotificationStatus
+  externalId   String?              @db.VarChar(160)
+  errorCode    String?              @db.VarChar(120)
+  errorMessage String?              @db.VarChar(500)
+  attemptedAt  DateTime             @default(now())
+
+  @@index([enquiryId])
+  @@index([channel])
+  @@index([status])
+  @@index([attemptedAt])
+}

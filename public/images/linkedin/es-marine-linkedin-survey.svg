@@ -1,0 +1,87 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="960"
+  height="600"
+  viewBox="0 0 960 600"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">ESMARINE branded marine survey update graphic</title>
+  <desc id="desc">
+    Navy ESMARINE graphic with chart lines, survey checklist marks, vessel outline, and
+    LinkedIn mark.
+  </desc>
+  <rect width="960" height="600" fill="#071522" />
+  <circle cx="710" cy="180" r="92" fill="none" stroke="#2F6F73" stroke-width="4" opacity=".7" />
+  <path
+    d="M710 88V272M618 180H802M644 114L776 246M776 114L644 246"
+    stroke="#2F6F73"
+    stroke-width="3"
+    opacity=".6"
+  />
+  <g opacity=".18" stroke="#D9E0E7">
+    <path d="M72 116H520M72 176H480M72 236H540M72 296H450M72 356H570" />
+    <path d="M616 420C706 382 792 454 888 402" />
+  </g>
+  <g transform="translate(104 338)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 74H520" stroke="#2F6F73" stroke-width="10" />
+    <path d="M88 70H428L382 132H146C112 132 92 112 78 82Z" fill="#F4F6F8" stroke="none" />
+    <path d="M166 44H298L350 70H126Z" fill="#D9E0E7" stroke="none" />
+    <path d="M170 88H372" stroke="#667085" stroke-width="4" opacity=".45" />
+  </g>
+  <g transform="translate(710 92)">
+    <rect
+      width="96"
+      height="96"
+      rx="22"
+      fill="#FFFFFF"
+      fill-opacity=".1"
+      stroke="#FFFFFF"
+      stroke-opacity=".22"
+    />
+    <text
+      x="48"
+      y="63"
+      text-anchor="middle"
+      font-family="Arial, sans-serif"
+      font-size="44"
+      font-weight="700"
+      fill="#FFFFFF"
+    >
+      in
+    </text>
+  </g>
+  <text
+    x="72"
+    y="92"
+    font-family="Arial, sans-serif"
+    font-size="22"
+    font-weight="700"
+    fill="#9ED5D8"
+  >
+    ESMARINE
+  </text>
+  <text
+    x="72"
+    y="150"
+    font-family="Arial, sans-serif"
+    font-size="46"
+    font-weight="700"
+    fill="#FFFFFF"
+  >
+    Independent Survey
+  </text>
+  <text
+    x="72"
+    y="203"
+    font-family="Arial, sans-serif"
+    font-size="46"
+    font-weight="700"
+    fill="#FFFFFF"
+  >
+    Attendance
+  </text>
+  <text x="72" y="258" font-family="Arial, sans-serif" font-size="23" fill="#D9E0E7">
+    Pre-purchase • Marine survey • Condition inspection
+  </text>
+</svg>
